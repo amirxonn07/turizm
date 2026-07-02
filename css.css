@@ -1,0 +1,110 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+h1{
+    font-size: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     background-color: rgb(113, 184, 255);
+     color: white;
+}
+.main{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(113, 184, 255);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+.vil{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 60px;
+}
+
+.btn{
+    width: 130px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: red;
+    color: white;
+    font-size: 25px;
+}
+
+.btn2{
+    width: 130px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: green;
+    color: white;
+    font-size: 25px;
+}
+
+.btn3{
+    width: 130px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: gray;
+    color: white;
+    font-size: 25px;
+}
+
+.btn4{
+    width: 130px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: dodgerblue;
+    color: white;
+    font-size: 25px;
+}
+
+.btn5{
+    width: 130px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: blue;
+    color: white;
+    font-size: 25px;
+}
+
+.btn6{
+    width: 130px;
+    height: 70px;
+    border-radius: 50%;
+    background-color:chocolate;
+    color: white;
+    font-size: 25px;
+}
+
+.btn7{
+    width: 130px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: rgb(191, 191, 59);
+    color: white;
+    font-size: 25px;
+}
+
+
+.img{
+    width: 500px;
+    height: 300px;
+    margin-left: 180px;
+    margin-bottom:  80px;   
+}
+
+
+
+
+
+
+
+
+
+
+
